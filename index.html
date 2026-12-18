@@ -316,26 +316,19 @@
             color: #ffffff;
         }
 
-        /* Styled Soft-Blue Dashed-Border Image Placeholders with Soft Red Hover */
-        .img-placeholder {
+        /* Soft-Blue Dashed-Border Background Images with Soft Red Hover */
+        .bg-image {
             border: 1.5px dashed rgba(173, 204, 230, 0.48);
             background: rgba(44, 62, 85, 0.55);
             border-radius: 4px;
-            padding: 2rem 1.25rem;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
+            width: 100%;
             min-height: 11.5rem;
+            object-fit: cover;
+            display: block;
             transition: border-color 0.2s ease, background-color 0.2s ease;
         }
 
-        .img-placeholder svg {
-            color: var(--accent-red-soft);
-        }
-
-        .img-placeholder:hover {
+        .bg-image:hover {
             border-color: var(--accent-red);
             background: rgba(217, 123, 123, 0.1);
         }
@@ -438,7 +431,7 @@
                         Chair Production Line Simulation
                     </h1>
                     <p class="tracked-sub text-xs sm:text-sm text-white/75 leading-relaxed max-w-xl mx-auto">
-                        Python discrete-event simulation &bull; Tkinter HMI &bull; PID Powder-Coat Cure Oven &bull; InfluxDB 2.7 &amp; Grafana 11.0.0
+                        Final Project for Advanced Programming by Henry Umanzor, 19th of December, 2026.
                     </p>
                 </div>
             </div>
@@ -460,7 +453,7 @@
         <!-- Footer -->
         <footer id="footer">
             <p class="tracked-sub text-[11px] text-white/50">
-                Chair Production Line Simulation &bull; Dimension Theme Architecture
+                Chair Production Line Simulation &bull; Henry Daniel Umanzor Abrego - 100008637 - SRH
             </p>
         </footer>
     </div>
@@ -479,29 +472,6 @@
             </button>
 
             <h2 id="heading-intro">Introduction</h2>
-
-            <!-- 2 Image Placeholders -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-                <div class="img-placeholder">
-                    <svg class="w-8 h-8 text-white/50 mb-3" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
-                        <rect x="3" y="4" width="18" height="16" rx="2"/>
-                        <circle cx="8.5" cy="9.5" r="1.5"/>
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 15l-5-5L5 20"/>
-                    </svg>
-                    <p class="text-xs uppercase tracking-[0.16em] text-white/90 font-semibold">Image Placeholder 1: System Overview Banner</p>
-                    <p class="text-xs text-white/55 mt-1.5">Wide overview graphic showing the Python simulation, Tkinter HMI, cure oven, and Grafana monitoring stack.</p>
-                </div>
-                <div class="img-placeholder">
-                    <svg class="w-8 h-8 text-white/50 mb-3" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
-                        <rect x="3" y="4" width="18" height="16" rx="2"/>
-                        <circle cx="8.5" cy="9.5" r="1.5"/>
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 15l-5-5L5 20"/>
-                    </svg>
-                    <p class="text-xs uppercase tracking-[0.16em] text-white/90 font-semibold">Image Placeholder 2: Regular Wooden Chair Exploded View</p>
-                    <p class="text-xs text-white/55 mt-1.5">Exploded CAD or schematic illustration labeling all seven components of the simulated chair.</p>
-                </div>
-            </div>
-
             <!-- Exact Provided Introduction Paragraph -->
             <p class="text-white/90 leading-relaxed text-[1.02rem] font-light">
                 This project simulates a chair production line in Python, gives an operator an HMI (Human-Machine Interface) to run it, and records the process in a time-series database. A chair is built from seven components: steel frame, hexagonal screw, washer, flat-head screw, rubber feet, wooden backrest and wooden seat. Each component is made, inspected, binned, assembled, inspected again, packaged and shipped (prod.py). A Tkinter HMI (hmi.py) starts and stops the line and shows the flow, the counters and a rejection log. Next to the line runs a simulated powder-coat cure oven, held at 190 &deg;C by a PID (Proportional Integral Derivative) controller that drives a gas burner; a temperature below 185 &deg;C raises an alarm and halts production. The HMI and a standalone script (producer.py) write temperature, burner output, fault and production counters to InfluxDB every 0.5 s, and Grafana queries them with Flux. An animation (anim.py) shows the same flow as a conveyor. The conclusion lists weaknesses found in the code, such as a scaling error in the PID integrator and hard-coded credentials, and the requirements for running a comparable system in a real plant.
@@ -518,28 +488,12 @@
                 </svg>
             </button>
 
-            <h2 id="heading-concept">Task 1: Conceptualization</h2>
+            <h2 id="heading-concept">Conceptualization</h2>
 
-            <!-- 2 Image Placeholders -->
+            <!-- 2 Background Images -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-                <div class="img-placeholder">
-                    <svg class="w-8 h-8 text-white/50 mb-3" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
-                        <rect x="3" y="4" width="18" height="16" rx="2"/>
-                        <circle cx="8.5" cy="9.5" r="1.5"/>
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 15l-5-5L5 20"/>
-                    </svg>
-                    <p class="text-xs uppercase tracking-[0.16em] text-white/90 font-semibold">Image Placeholder 1: 7-Component Bill of Materials Diagram</p>
-                    <p class="text-xs text-white/55 mt-1.5">Visual breakdown of the frame, fasteners (x4* grouped), rubber feet, backrest, and seat.</p>
-                </div>
-                <div class="img-placeholder">
-                    <svg class="w-8 h-8 text-white/50 mb-3" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
-                        <rect x="3" y="4" width="18" height="16" rx="2"/>
-                        <circle cx="8.5" cy="9.5" r="1.5"/>
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 15l-5-5L5 20"/>
-                    </svg>
-                    <p class="text-xs uppercase tracking-[0.16em] text-white/90 font-semibold">Image Placeholder 2: Production Line Concept Flowchart</p>
-                    <p class="text-xs text-white/55 mt-1.5">End-to-end flow diagram from component making and QC through bins, assembly, cure oven interlock, and shipping.</p>
-                </div>
+                <img class="bg-image" src="images/chair1.jpg" alt="Chair production line image">
+                <img class="bg-image" src="images/chair2.jpg" alt="Chair production line image">
             </div>
 
             <h3>Product &amp; Bill of Materials</h3>
@@ -575,33 +529,17 @@
                 </svg>
             </button>
 
-            <h2 id="heading-code">Task 2: Code &amp; Logic</h2>
+            <h2 id="heading-code">Code &amp; Logic</h2>
 
-            <!-- 2 Image Placeholders -->
+            <!-- 2 Background Images -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-                <div class="img-placeholder">
-                    <svg class="w-8 h-8 text-white/50 mb-3" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
-                        <rect x="3" y="4" width="18" height="16" rx="2"/>
-                        <circle cx="8.5" cy="9.5" r="1.5"/>
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 15l-5-5L5 20"/>
-                    </svg>
-                    <p class="text-xs uppercase tracking-[0.16em] text-white/90 font-semibold">Image Placeholder 1: Event Flow Architecture Diagram</p>
-                    <p class="text-xs text-white/55 mt-1.5">Simulation Threads &rarr; Event Queue &rarr; HMI &rarr; InfluxDB Writer &rarr; InfluxDB &amp; Grafana (+ producer.py).</p>
-                </div>
-                <div class="img-placeholder">
-                    <svg class="w-8 h-8 text-white/50 mb-3" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
-                        <rect x="3" y="4" width="18" height="16" rx="2"/>
-                        <circle cx="8.5" cy="9.5" r="1.5"/>
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 15l-5-5L5 20"/>
-                    </svg>
-                    <p class="text-xs uppercase tracking-[0.16em] text-white/90 font-semibold">Image Placeholder 2: Conveyor Animation Frame Preview</p>
-                    <p class="text-xs text-white/55 mt-1.5">Still frame or preview GIF capture of <span class="dim-code">chair_production_line.gif</span> generated by <span class="dim-code">anim.py</span>.</p>
-                </div>
+                <img class="bg-image" src="images/prodpipe.png" alt="Chair production line image">
+                <img class="bg-image" src="images/codeproducer.png" alt="Chair production line image">
             </div>
 
             <h3>Overview of the Code</h3>
             <p class="text-white/85 leading-relaxed mb-3">
-                The system has three layers: a simulation back end in Python, a Tkinter operator interface, and a monitoring layer made of InfluxDB and Grafana. The back end is split into small station classes so that the same model serves the console demo, the animation and the HMI. <span class="dim-code">anim.py</span> follows the layout of the ball-pen example from the lecture (make, QC, bin, assembly, final QC, pack, shipped) and extends it from four component lanes to seven.
+                The system has three layers: a simulation back end in Python, a Tkinter operator interface, and a monitoring layer made of InfluxDB and Grafana. The back end is split into small station classes so that the same model serves the console demo, the animation and the HMI. <span class="dim-code">anim.py</span> follows the layout of the ball-pen example from the lecture (make, QC, bin, assembly, final QC, pack, shipped) and extends it from four component lanes to seven. Here is the REPO for the <a href = "https://github.com/HenryUmanzor/ChairProductionManager"> PROJECT </a> as well as the source code for this <a href = "https://github.com/HenryUmanzor/ChairProduction"> WEBSITE </a>.
             </p>
 
             <!-- TABLE 1: Overview of the Code -->
@@ -707,26 +645,10 @@
 
             <h2 id="heading-pid">PID Controller &amp; Oven Model</h2>
 
-            <!-- 2 Image Placeholders -->
+            <!-- 2 Background Images -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-                <div class="img-placeholder">
-                    <svg class="w-8 h-8 text-white/50 mb-3" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
-                        <rect x="3" y="4" width="18" height="16" rx="2"/>
-                        <circle cx="8.5" cy="9.5" r="1.5"/>
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 15l-5-5L5 20"/>
-                    </svg>
-                    <p class="text-xs uppercase tracking-[0.16em] text-white/90 font-semibold">Image Placeholder 1: PID Step Response &amp; Dead-Time Graph</p>
-                    <p class="text-xs text-white/55 mt-1.5">Plot of the two-degree-of-freedom PID output and 20 s dead-time process response.</p>
-                </div>
-                <div class="img-placeholder">
-                    <svg class="w-8 h-8 text-white/50 mb-3" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
-                        <rect x="3" y="4" width="18" height="16" rx="2"/>
-                        <circle cx="8.5" cy="9.5" r="1.5"/>
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 15l-5-5L5 20"/>
-                    </svg>
-                    <p class="text-xs uppercase tracking-[0.16em] text-white/90 font-semibold">Image Placeholder 2: Thermal Controller Heater Trip Recovery Curve</p>
-                    <p class="text-xs text-white/55 mt-1.5">Temperature drop after tick 600 trip (~30 s to cross 185 &deg;C) and recovery back to 190 &deg;C.</p>
-                </div>
+                <img class="bg-image" src="images/PID.png" alt="Chair production line image">
+                <img class="bg-image" src="images/oven.jpg" alt="Chair production line image">
             </div>
 
             <h3>Two-Degree-of-Freedom PID Control Law</h3>
@@ -792,26 +714,10 @@
 
             <h2 id="heading-hmi">Front-End Logic (HMI)</h2>
 
-            <!-- 2 Image Placeholders -->
+            <!-- 2 Background Images -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-                <div class="img-placeholder">
-                    <svg class="w-8 h-8 text-white/50 mb-3" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
-                        <rect x="3" y="4" width="18" height="16" rx="2"/>
-                        <circle cx="8.5" cy="9.5" r="1.5"/>
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 15l-5-5L5 20"/>
-                    </svg>
-                    <p class="text-xs uppercase tracking-[0.16em] text-white/90 font-semibold">Image Placeholder 1: Tkinter HMI Full Interface Screenshot</p>
-                    <p class="text-xs text-white/55 mt-1.5">Normal running state showing all 7 lanes, counters, rejection log, and oven panel.</p>
-                </div>
-                <div class="img-placeholder">
-                    <svg class="w-8 h-8 text-white/50 mb-3" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
-                        <rect x="3" y="4" width="18" height="16" rx="2"/>
-                        <circle cx="8.5" cy="9.5" r="1.5"/>
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 15l-5-5L5 20"/>
-                    </svg>
-                    <p class="text-xs uppercase tracking-[0.16em] text-white/90 font-semibold">Image Placeholder 2: Low-Temperature Alarm &amp; Reset State</p>
-                    <p class="text-xs text-white/55 mt-1.5">Screenshot of the red alarm bar (&lt;185 &deg;C fault) and manual RESET ALARM workflow.</p>
-                </div>
+                <img class="bg-image" src="images/hmishow1.png" alt="Chair production line image">
+                <img class="bg-image" src="images/hmishow2.png" alt="Chair production line image">
             </div>
 
             <p class="text-white/85 leading-relaxed mb-4">
@@ -887,26 +793,10 @@
 
             <h2 id="heading-telemetry">Database: InfluxDB</h2>
 
-            <!-- 2 Image Placeholders -->
+            <!-- 2 Background Images -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-                <div class="img-placeholder">
-                    <svg class="w-8 h-8 text-white/50 mb-3" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
-                        <rect x="3" y="4" width="18" height="16" rx="2"/>
-                        <circle cx="8.5" cy="9.5" r="1.5"/>
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 15l-5-5L5 20"/>
-                    </svg>
-                    <p class="text-xs uppercase tracking-[0.16em] text-white/90 font-semibold">Image Placeholder 1: InfluxDB 2.7 Bucket &amp; Schema Explorer</p>
-                    <p class="text-xs text-white/55 mt-1.5">Data Explorer view showing measurement <span class="dim-code">machine</span>, tag <span class="dim-code">line=A</span>, and live fields.</p>
-                </div>
-                <div class="img-placeholder">
-                    <svg class="w-8 h-8 text-white/50 mb-3" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
-                        <rect x="3" y="4" width="18" height="16" rx="2"/>
-                        <circle cx="8.5" cy="9.5" r="1.5"/>
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 15l-5-5L5 20"/>
-                    </svg>
-                    <p class="text-xs uppercase tracking-[0.16em] text-white/90 font-semibold">Image Placeholder 2: Docker Compose Container Status</p>
-                    <p class="text-xs text-white/55 mt-1.5">Terminal or Docker Desktop screenshot showing <span class="dim-code">influxdb</span> (8086) and <span class="dim-code">grafana</span> (3000) healthy.</p>
-                </div>
+                <img class="bg-image" src="images/influxdb1.png" alt="Chair production line image">
+                <img class="bg-image" src="images/influxdb2.png" alt="Chair production line image">
             </div>
 
             <p class="text-white/85 leading-relaxed mb-4">
@@ -958,26 +848,10 @@
 
             <h2 id="heading-grafana">Dashboard: Grafana</h2>
 
-            <!-- 2 Image Placeholders -->
+            <!-- 2 Background Images -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-                <div class="img-placeholder">
-                    <svg class="w-8 h-8 text-white/50 mb-3" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
-                        <rect x="3" y="4" width="18" height="16" rx="2"/>
-                        <circle cx="8.5" cy="9.5" r="1.5"/>
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 15l-5-5L5 20"/>
-                    </svg>
-                    <p class="text-xs uppercase tracking-[0.16em] text-white/90 font-semibold">Image Placeholder 1: Grafana Dashboard Overview Screenshot</p>
-                    <p class="text-xs text-white/55 mt-1.5">Full dashboard view with oven temperature, burner output, fault stat, state timeline, and production panels.</p>
-                </div>
-                <div class="img-placeholder">
-                    <svg class="w-8 h-8 text-white/50 mb-3" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
-                        <rect x="3" y="4" width="18" height="16" rx="2"/>
-                        <circle cx="8.5" cy="9.5" r="1.5"/>
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 15l-5-5L5 20"/>
-                    </svg>
-                    <p class="text-xs uppercase tracking-[0.16em] text-white/90 font-semibold">Image Placeholder 2: Flux Query Editor Panel Preview</p>
-                    <p class="text-xs text-white/55 mt-1.5">Grafana panel editor configured with the InfluxDB Flux query and <span class="dim-code">aggregateWindow</span>.</p>
-                </div>
+                <img class="bg-image" src="images/grafana1.png" alt="Chair production line image">
+                <img class="bg-image" src="images/grafana2.png" alt="Chair production line image">
             </div>
 
             <p class="text-white/85 leading-relaxed mb-3">
